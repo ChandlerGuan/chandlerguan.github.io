@@ -1,0 +1,321 @@
+{
+  "name": "Yue Guan",
+  "nickname": "管乐 · Chandler",
+  "site_url": "https://chandlerguan.github.io/",
+  "email": "yueguan@ucsd.edu",
+  "github": "https://github.com/ChandlerGuan",
+  "scholar": "https://scholar.google.com/citations?user=OaXXL50AAAAJ&hl=en",
+  "cv": "",
+  "photo": "assets/photo.jpg",
+  "position": "Postdoctoral Researcher, Picasso Lab, Department of Computer Science and Engineering, UC San Diego",
+  "about": [
+    "I am a postdoctoral researcher at <a href=\"https://picassolab.ucsd.edu/\">Picasso Lab</a> at UC San Diego, working with <a href=\"https://picassolab.ucsd.edu/people/prof-yufei-ding\">Prof. Yufei Ding</a>. I received my Ph.D. in Computer Science from Shanghai Jiao Tong University, advised by Prof. Jingwen Leng, and my M.E. from Waseda University, advised by Prof. Takashi Ohsawa.",
+    "My research builds compiler and systems infrastructure for efficient deep learning: making AI execution observable, efficiently scheduled, and systematically tunable. I increasingly study how AI agents can use that infrastructure, compiler representations and profiling evidence in particular, to generate and optimize efficient programs."
+  ],
+  "themes": [
+    {
+      "title": "Observable AI execution",
+      "text": "Instrumentation and profiling infrastructure that makes AI execution visible at the level where developers and compilers make their decisions.",
+      "papers": [
+        "kperfir",
+        "amanda",
+        "proton"
+      ]
+    },
+    {
+      "title": "Tunable compiler abstractions",
+      "text": "Compiler representations that turn hand-tuned schedules, sparse patterns, and multi-GPU communication into spaces a compiler can search and tune.",
+      "papers": [
+        "mercury",
+        "syncopate",
+        "fractal"
+      ]
+    },
+    {
+      "title": "Agentic program optimization",
+      "text": "Benchmarks, environments, and tools that let AI agents use compilers and profilers to produce and validate efficient GPU programs.",
+      "papers": [
+        "tritongym",
+        "argus",
+        "yggdrasil"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "date": "2026",
+      "text": "OSDI 2026 Professional Grant"
+    },
+    {
+      "date": "2026",
+      "text": "ISCA 2026 Best Paper Award (Orders in Chaos)"
+    },
+    {
+      "date": "2023",
+      "text": "Distinguished Ph.D. of the John Hopcroft Center for Computer Science, Shanghai Jiao Tong University"
+    },
+    {
+      "date": "2019",
+      "text": "Monbukagakusho Honor's Scholarship, Waseda University"
+    },
+    {
+      "date": "2018",
+      "text": "Reserved Scholarship for Successful International Examinees, Waseda University"
+    },
+    {
+      "date": "2015",
+      "text": "Distinguished Undergraduate of Shanghai Jiao Tong University"
+    }
+  ],
+  "talks": [
+    {
+      "date": "Nov 2026",
+      "venue": "GPUMode",
+      "title": "Multi-GPU Auto-Tuning Compilers"
+    },
+    {
+      "date": "Nov 2026",
+      "venue": "Architecture Seminar, UC San Diego",
+      "title": "Generating Efficient Programs for AI Accelerators"
+    },
+    {
+      "date": "Apr 2026",
+      "venue": "DSL Seminar, University of Pennsylvania",
+      "title": "ML Tensor Compilers"
+    },
+    {
+      "date": "Oct 2025",
+      "venue": "George Mason University",
+      "title": "ML Tensor Compilers"
+    },
+    {
+      "date": "Oct 2025",
+      "venue": "Meta",
+      "title": "Mercury: Unlocking Multi-GPU Operator Optimization for LLMs via Remote Memory Scheduling"
+    },
+    {
+      "date": "Sep 2025",
+      "venue": "ML System Seminar, Rice University",
+      "title": "ML Tensor Compilers"
+    },
+    {
+      "date": "Jul 2025",
+      "venue": "ByteDance Seed",
+      "title": "KPerfIR: Towards an Open and Compiler-centric Ecosystem for GPU Kernel Performance Tooling on Modern AI Workloads"
+    },
+    {
+      "date": "May 2025",
+      "venue": "MLSys Seminar, UC San Diego",
+      "title": "KPerfIR: Towards an Open and Compiler-centric Ecosystem for GPU Kernel Performance Tooling on Modern AI Workloads"
+    },
+    {
+      "date": "Mar 2025",
+      "venue": "Meta",
+      "title": "Distributed Compiler for AI Operators"
+    },
+    {
+      "date": "Nov 2024",
+      "venue": "ML Systems Group, UC San Diego",
+      "title": ""
+    },
+    {
+      "date": "Jun 2024",
+      "venue": "MSRA",
+      "title": "Amanda: Unified Instrumentation Framework for Deep Neural Networks"
+    },
+    {
+      "date": "May 2024",
+      "venue": "ISEDA Tutorial",
+      "title": "Amanda: Unified Instrumentation Framework for Deep Neural Networks"
+    },
+    {
+      "date": "Apr 2024",
+      "venue": "ASPLOS Tutorial",
+      "title": "Amanda: Unified Instrumentation Framework for Deep Neural Networks"
+    },
+    {
+      "date": "Dec 2023",
+      "venue": "ChinaSys",
+      "title": "Amanda: Unified Instrumentation Framework for Deep Neural Networks"
+    }
+  ],
+  "service": [
+    {
+      "date": "2027",
+      "text": [
+        "Web Chair: PPoPP",
+        "Extended Program Committee: EuroSys"
+      ]
+    },
+    {
+      "date": "2026",
+      "text": [
+        "Gold Reviewer: ICML",
+        "Reviewer: NeurIPS, ICLR, TACO",
+        "Artifact Evaluation: ASPLOS"
+      ]
+    },
+    {
+      "date": "2025",
+      "text": [
+        "Reviewer: NeurIPS, TACO, CAL, AAAI",
+        "Artifact Evaluation: SOSP"
+      ]
+    },
+    {
+      "date": "2024",
+      "text": [
+        "Reviewer: AAAI"
+      ]
+    },
+    {
+      "date": "2023",
+      "text": [
+        "Reviewer: AAAI, EMNLP"
+      ]
+    },
+    {
+      "date": "2022",
+      "text": [
+        "Reviewer: AAAI"
+      ]
+    }
+  ],
+  "teaching": [
+    {
+      "date": "2024",
+      "text": "Teaching assistant, Advanced Machine Learning Systems, Shanghai Jiao Tong University"
+    },
+    {
+      "date": "2020",
+      "text": "Teaching assistant, Computer Organization, Shanghai Jiao Tong University"
+    },
+    {
+      "date": "2019",
+      "text": "Teaching assistant, Computer Organization, Shanghai Jiao Tong University"
+    },
+    {
+      "date": "2018",
+      "text": "Teaching assistant, Semiconductor Memory Devices, Waseda University"
+    },
+    {
+      "date": "2018",
+      "text": "Teaching assistant, Emerging Memories, Waseda University"
+    }
+  ],
+  "experience": [
+    {
+      "date": "Oct 2024 – now",
+      "text": "Postdoctoral Researcher, Picasso Lab, UC San Diego (advisor: Yufei Ding)"
+    },
+    {
+      "date": "Sep 2023 – Dec 2023",
+      "text": "Research Intern, NVIDIA, Shanghai"
+    },
+    {
+      "date": "Aug 2022 – Aug 2023",
+      "text": "Research Intern, Qizhi Institute, Shanghai"
+    },
+    {
+      "date": "Jun 2020 – Oct 2020",
+      "text": "Intern, NVIDIA, Beijing"
+    }
+  ],
+  "education": [
+    {
+      "date": "2019 – 2024",
+      "text": "Ph.D., Computer Science, Department of Computer Science and Engineering, Shanghai Jiao Tong University (advisor: Jingwen Leng)"
+    },
+    {
+      "date": "2017 – 2019",
+      "text": "M.E., Integrated Systems, School of Information, Production and Systems, Waseda University (advisor: Takashi Ohsawa)"
+    },
+    {
+      "date": "2014 – 2018",
+      "text": "B.S., Computer Science (IEEE Honor Class), Department of Computer Science and Engineering, Shanghai Jiao Tong University"
+    }
+  ],
+  "dblp": "https://dblp.org/pid/54/7820-3.html",
+  "orcid": "https://orcid.org/0009-0005-7433-2627",
+  "news": [
+    {
+      "date": "Sep 2026",
+      "text": "Three papers (AsymHP, FlashEvolve, Qubrio) are accepted by NeurIPS 2026."
+    },
+    {
+      "date": "Jun 2026",
+      "text": "Orders in Chaos wins the Best Paper Award at ISCA 2026."
+    },
+    {
+      "date": "May 2026",
+      "text": "I am selected as a Gold Reviewer for ICML 2026."
+    },
+    {
+      "date": "Apr 2026",
+      "text": "TritonGym and ScaleSim are accepted by ICML 2026."
+    },
+    {
+      "date": "Apr 2026",
+      "text": "Orders in Chaos is selected as a best paper candidate at ISCA 2026."
+    },
+    {
+      "date": "Apr 2026",
+      "text": "I give a talk at the DSL Seminar, University of Pennsylvania."
+    }
+  ],
+  "past_news": [
+    {
+      "date": "Mar 2026",
+      "text": "Syncopate is accepted by OSDI 2026; Orders in Chaos is accepted by ISCA 2026."
+    },
+    {
+      "date": "Feb 2026",
+      "text": "I give a guest lecture at UC San Diego."
+    },
+    {
+      "date": "Nov 2025",
+      "text": "I give a talk at George Mason University."
+    },
+    {
+      "date": "Oct 2025",
+      "text": "Proton is accepted by CGO 2026. I give a talk at Meta."
+    },
+    {
+      "date": "Sep 2025",
+      "text": "Yggdrasil and KVFlow are accepted by NeurIPS 2025. I give a talk at the MLSys Seminar, Rice University."
+    },
+    {
+      "date": "Jul 2025",
+      "text": "Mercury is accepted by SOSP 2025. I give a talk at ByteDance Seed."
+    },
+    {
+      "date": "May 2025",
+      "text": "One paper is accepted by ICML 2025."
+    },
+    {
+      "date": "Mar 2025",
+      "text": "KPerfIR and WLB-LLM are accepted by OSDI 2025. I give a talk at Meta."
+    },
+    {
+      "date": "Feb 2025",
+      "text": "FastTree is accepted by MLSys 2025."
+    },
+    {
+      "date": "Jan 2025",
+      "text": "MANT and VQ-LLM are accepted by HPCA 2025."
+    },
+    {
+      "date": "Nov 2024",
+      "text": "I give a talk at the UC San Diego ML Systems Group."
+    },
+    {
+      "date": "Oct 2024",
+      "text": "I join the Picasso Lab at UC San Diego as a postdoctoral researcher."
+    },
+    {
+      "date": "Sep 2024",
+      "text": "I receive my Ph.D. from Shanghai Jiao Tong University."
+    }
+  ],
+  "personal": "Super baseball fan. Let’s go <a href=\"https://en.wikipedia.org/wiki/Fukuoka_SoftBank_Hawks\">Fukuoka SoftBank Hawks</a> and <a href=\"https://en.wikipedia.org/wiki/San_Diego_Padres\">San Diego Padres</a>! I enjoy doing some sabermetrics with ML and LLMs, and I am more than happy to have a random chat about these little projects."
+}

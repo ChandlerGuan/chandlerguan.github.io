@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yue Guan</title>
+<meta name="description" content="Yue Guan (管乐 · Chandler), postdoctoral researcher at UC San Diego. Compilers and systems for efficient deep learning and agentic program optimization.">
+<link rel="canonical" href="https://chandlerguan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yue Guan">
+<meta property="og:description" content="Yue Guan (管乐 · Chandler), postdoctoral researcher at UC San Diego. Compilers and systems for efficient deep learning and agentic program optimization.">
+<meta property="og:url" content="https://chandlerguan.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Yue Guan", "alternateName": "\u7ba1\u4e50 \u00b7 Chandler", "jobTitle": "Postdoctoral Researcher", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of California San Diego"}, "url": "https://chandlerguan.github.io/", "sameAs": ["https://github.com/ChandlerGuan", "https://scholar.google.com/citations?user=OaXXL50AAAAJ&hl=en", "https://dblp.org/pid/54/7820-3.html", "https://orcid.org/0009-0005-7433-2627"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <img class="photo" src="assets/photo.jpg" alt="Portrait of Yue Guan" width="128" height="128">
+    <div class="id">
+      <h1>Yue Guan <span class="nick">(管乐 · Chandler)</span></h1>
+      <p class="pos">Postdoctoral Researcher, Picasso Lab, Department of Computer Science and Engineering, UC San Diego</p>
+      <p class="links"><a href="mailto:yueguan@ucsd.edu">Email</a> <a href="https://github.com/ChandlerGuan">GitHub</a> <a href="https://scholar.google.com/citations?user=OaXXL50AAAAJ&amp;hl=en">Google Scholar</a> <a href="https://dblp.org/pid/54/7820-3.html">DBLP</a> <a href="https://orcid.org/0009-0005-7433-2627">ORCID</a></p>
+    </div>
+  </div>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#news">News</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#talks">Talks</a>
+    <a href="#service">Service</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#awards">Awards</a>
+    <a href="#background">Background</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="about">
+    <h2>About</h2>
+    <p>I am a postdoctoral researcher at <a href="https://picassolab.ucsd.edu/">Picasso Lab</a> at UC San Diego, working with <a href="https://picassolab.ucsd.edu/people/prof-yufei-ding">Prof. Yufei Ding</a>. I received my Ph.D. in Computer Science from Shanghai Jiao Tong University, advised by Prof. Jingwen Leng, and my M.E. from Waseda University, advised by Prof. Takashi Ohsawa.</p>
+<p>My research builds compiler and systems infrastructure for efficient deep learning: making AI execution observable, efficiently scheduled, and systematically tunable. I increasingly study how AI agents can use that infrastructure, compiler representations and profiling evidence in particular, to generate and optimize efficient programs.</p>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <div class="news-scroll" tabindex="0" role="region" aria-label="News, scrollable"><dl class="list"><dt>Sep 2026</dt><dd>Three papers (AsymHP, FlashEvolve, Qubrio) are accepted by NeurIPS 2026.</dd><dt>Jun 2026</dt><dd>Orders in Chaos wins the Best Paper Award at ISCA 2026.</dd><dt>May 2026</dt><dd>I am selected as a Gold Reviewer for ICML 2026.</dd><dt>Apr 2026</dt><dd>TritonGym and ScaleSim are accepted by ICML 2026.</dd><dt>Apr 2026</dt><dd>Orders in Chaos is selected as a best paper candidate at ISCA 2026.</dd><dt>Apr 2026</dt><dd>I give a talk at the DSL Seminar, University of Pennsylvania.</dd><dt>Mar 2026</dt><dd>Syncopate is accepted by OSDI 2026; Orders in Chaos is accepted by ISCA 2026.</dd><dt>Feb 2026</dt><dd>I give a guest lecture at UC San Diego.</dd><dt>Nov 2025</dt><dd>I give a talk at George Mason University.</dd><dt>Oct 2025</dt><dd>Proton is accepted by CGO 2026. I give a talk at Meta.</dd><dt>Sep 2025</dt><dd>Yggdrasil and KVFlow are accepted by NeurIPS 2025. I give a talk at the MLSys Seminar, Rice University.</dd><dt>Jul 2025</dt><dd>Mercury is accepted by SOSP 2025. I give a talk at ByteDance Seed.</dd><dt>May 2025</dt><dd>One paper is accepted by ICML 2025.</dd><dt>Mar 2025</dt><dd>KPerfIR and WLB-LLM are accepted by OSDI 2025. I give a talk at Meta.</dd><dt>Feb 2025</dt><dd>FastTree is accepted by MLSys 2025.</dd><dt>Jan 2025</dt><dd>MANT and VQ-LLM are accepted by HPCA 2025.</dd><dt>Nov 2024</dt><dd>I give a talk at the UC San Diego ML Systems Group.</dd><dt>Oct 2024</dt><dd>I join the Picasso Lab at UC San Diego as a postdoctoral researcher.</dd><dt>Sep 2024</dt><dd>I receive my Ph.D. from Shanghai Jiao Tong University.</dd></dl></div>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <div class="themes">
+      <div class="theme"><h3>Observable AI execution</h3><p>Instrumentation and profiling infrastructure that makes AI execution visible at the level where developers and compilers make their decisions.</p><p class="related"><a href="#pub-kperfir">KPerfIR</a>, <a href="#pub-amanda">Amanda</a>, <a href="#pub-proton">Proton</a></p></div>
+<div class="theme"><h3>Tunable compiler abstractions</h3><p>Compiler representations that turn hand-tuned schedules, sparse patterns, and multi-GPU communication into spaces a compiler can search and tune.</p><p class="related"><a href="#pub-mercury">Mercury</a>, <a href="#pub-syncopate">Syncopate</a>, <a href="#pub-fractal">Fractal</a></p></div>
+<div class="theme"><h3>Agentic program optimization</h3><p>Benchmarks, environments, and tools that let AI agents use compilers and profilers to produce and validate efficient GPU programs.</p><p class="related"><a href="#pub-tritongym">TritonGym</a>, <a href="#pub-argus">Argus</a>, <a href="#pub-yggdrasil">Yggdrasil</a></p></div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <div class="filters" role="group" aria-label="Filter publications">
+      <button type="button" data-filter="selected" aria-pressed="true">Selected</button><button type="button" data-filter="all" aria-pressed="false">All</button><button type="button" data-filter="systems" aria-pressed="false">Systems</button><button type="button" data-filter="compilers" aria-pressed="false">Compilers</button><button type="button" data-filter="agents" aria-pressed="false">Agents</button><button type="button" data-filter="compression" aria-pressed="false">Compression</button><button type="button" data-filter="accelerators" aria-pressed="false">Accelerators</button>
+    </div>
+    <p class="note">* denotes equal contribution. Authors are listed as in the papers.</p>
+    <div class="group"><ol class="pubs"><li class="pub" id="pub-tlx" data-tags="compilers selected"><div class="t">TLX: Hardware-Native, Evolvable MIMW GPU Compiler for Large-scale Production Environments</div><div class="a"><strong>Yue Guan</strong>, Hongtao Yu, Peng Chen, Daohang Shi, Karthikeyan Manivannan, Nick Riasanovsky, Manman Ren, Lei Wang, Shane Nay, Partha Kanuparthy, Zhijing Li, Ying Liu, Zaifeng Pan, Zhengding Hu, Yufei Ding</div><div class="meta"><span class="venue">arXiv 2026</span><a href="https://arxiv.org/abs/2605.10905">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@misc{guan2026tlx,
+  title     = {TLX: Hardware-Native, Evolvable MIMW GPU Compiler for Large-scale Production Environments},
+  author    = {Guan, Yue and Yu, Hongtao and Chen, Peng and Shi, Daohang and Manivannan, Karthikeyan and Riasanovsky, Nick and Ren, Manman and Wang, Lei and Nay, Shane and Kanuparthy, Partha and Li, Zhijing and Liu, Ying and Pan, Zaifeng and Hu, Zhengding and Ding, Yufei},
+  note      = {arXiv},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-argus" data-tags="agents systems"><div class="t">Argus: Orchestrating Cross-Layer GPU Performance Measurements around Semantic Regions</div><div class="a">Jianzhu Yao*, <strong>Yue Guan*</strong>, Srivatsan Ramesh, Yuanwei Fang, Jian Jiao, Boda Li, Yueming Hao, Xinwei Qiang, Pramod Viswanath, Yufei Ding, Bill Yoshimi, Alexey Loginov, Shane Nay, Adnan Aziz</div><div class="meta"><span class="venue">arXiv 2026</span><a href="https://arxiv.org/abs/2609.12299">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@misc{yao2026argus,
+  title     = {Argus: Orchestrating Cross-Layer GPU Performance Measurements around Semantic Regions},
+  author    = {Yao, Jianzhu and Guan, Yue and Ramesh, Srivatsan and Fang, Yuanwei and Jiao, Jian and Li, Boda and Hao, Yueming and Qiang, Xinwei and Viswanath, Pramod and Ding, Yufei and Yoshimi, Bill and Loginov, Alexey and Nay, Shane and Aziz, Adnan},
+  note      = {arXiv},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-pancake" data-tags="agents systems"><div class="t">Pancake: Hierarchical Memory System for Multi-Agent LLM Serving</div><div class="a">Zhengding Hu, Zaifeng Pan, Prabhleen Kaur, Vibha Murthy, Zhongkai Yu, <strong>Yue Guan</strong>, Zhen Wang, Steven Swanson, Yufei Ding</div><div class="meta"><span class="venue">arXiv 2026</span><details class="bib"><summary>BibTeX</summary><pre>@misc{hu2026pancake,
+  title     = {Pancake: Hierarchical Memory System for Multi-Agent LLM Serving},
+  author    = {Hu, Zhengding and Pan, Zaifeng and Kaur, Prabhleen and Murthy, Vibha and Yu, Zhongkai and Guan, Yue and Wang, Zhen and Swanson, Steven and Ding, Yufei},
+  note      = {arXiv},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-jigsawrl" data-tags="agents systems"><div class="t">JigsawRL: Assembling RL Pipelines for Efficient LLM Post-Training</div><div class="a">Zhengding Hu, Hehua Ouyang, Chang Chen, Zaifeng Pan, <strong>Yue Guan</strong>, Zhongkai Yu, Zhen Wang, Steven Swanson, Yufei Ding</div><div class="meta"><span class="venue">arXiv 2026</span><details class="bib"><summary>BibTeX</summary><pre>@misc{hu2026jigsawrl,
+  title     = {JigsawRL: Assembling RL Pipelines for Efficient LLM Post-Training},
+  author    = {Hu, Zhengding and Ouyang, Hehua and Chen, Chang and Pan, Zaifeng and Guan, Yue and Yu, Zhongkai and Wang, Zhen and Swanson, Steven and Ding, Yufei},
+  note      = {arXiv},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-tritongym" data-tags="agents compilers selected"><div class="t">TritonGym: A Benchmark for Agentic LLM Workflows in Triton GPU Code Generation</div><div class="a"><strong>Yue Guan</strong>, Yichen Lin, Xu Zhao, Jianzhu Yao, Xinwei Qiang, Zhongkai Yu, Pramod Viswanath, Yufei Ding, Adnan Aziz</div><div class="meta"><span class="venue">ICML 2026</span><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2026tritongym,
+  title     = {TritonGym: A Benchmark for Agentic LLM Workflows in Triton GPU Code Generation},
+  author    = {Guan, Yue and Lin, Yichen and Zhao, Xu and Yao, Jianzhu and Qiang, Xinwei and Yu, Zhongkai and Viswanath, Pramod and Ding, Yufei and Aziz, Adnan},
+  booktitle = {ICML 2026},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-syncopate" data-tags="compilers selected"><div class="t">Syncopate: Automatic Fine-Grained Compute-Communication Overlap via Chunk-Centric Scheduling</div><div class="a">Xinwei Qiang*, <strong>Yue Guan*</strong>, Zhengding Hu, Keren Zhou, Yufei Ding, Adnan Aziz</div><div class="meta"><span class="venue">OSDI 2026</span><a href="https://arxiv.org/abs/2601.20595">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{qiang2026syncopate,
+  title     = {Syncopate: Automatic Fine-Grained Compute-Communication Overlap via Chunk-Centric Scheduling},
+  author    = {Qiang, Xinwei and Guan, Yue and Hu, Zhengding and Zhou, Keren and Ding, Yufei and Aziz, Adnan},
+  booktitle = {OSDI 2026},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-qubrio" data-tags="agents compilers"><div class="t">Qubrio: High-Performance Quantum Compilation via Multi-Agent LLM Collaboration</div><div class="a">Jixuan Ruan, Zhuo Cui, Zhengding Hu, Zhongkai Yu, Xiang Fang, <strong>Yue Guan</strong>, Jason Ludmir, Phillip E Weinberg, Xiu-Zhe Luo, Sheng-Tao Wang, Sonia Lopez Alarcon, Hezi Zhang, Yufei Ding</div><div class="meta"><span class="venue">NeurIPS 2026</span><a href="https://openreview.net/pdf?id=sXWcrsoU6J">PDF</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{ruan2026qubrio,
+  title     = {Qubrio: High-Performance Quantum Compilation via Multi-Agent LLM Collaboration},
+  author    = {Ruan, Jixuan and Cui, Zhuo and Hu, Zhengding and Yu, Zhongkai and Fang, Xiang and Guan, Yue and Ludmir, Jason and Weinberg, Phillip E and Luo, Xiu-Zhe and Wang, Sheng-Tao and Alarcon, Sonia Lopez and Zhang, Hezi and Ding, Yufei},
+  booktitle = {NeurIPS 2026},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-flashevolve" data-tags="agents systems"><div class="t">FlashEvolve: Accelerating Agent Self-Evolution with Asynchronous Stage Orchestration</div><div class="a">Zhengding Hu, Mingge Lu, Zhen Wang, Jixuan Ruan, Chang Chen, Zaifeng Pan, <strong>Yue Guan</strong>, Ruiyi Wang, Zhongkai Yu, Chao Zhang, Yufei Ding</div><div class="meta"><span class="venue">NeurIPS 2026</span><a href="https://openreview.net/pdf?id=hQqV68QK4q">PDF</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{hu2026flashevolve,
+  title     = {FlashEvolve: Accelerating Agent Self-Evolution with Asynchronous Stage Orchestration},
+  author    = {Hu, Zhengding and Lu, Mingge and Wang, Zhen and Ruan, Jixuan and Chen, Chang and Pan, Zaifeng and Guan, Yue and Wang, Ruiyi and Yu, Zhongkai and Zhang, Chao and Ding, Yufei},
+  booktitle = {NeurIPS 2026},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-asymhp" data-tags="systems"><div class="t">AsymHP: Load-Balanced Sparse Attention for Video Diffusion Transformers</div><div class="a">Xinwei Qiang, <strong>Yue Guan</strong>, Ruihan Zhu, Mihir Jagtap, Zaifeng Pan, Zhongkai Yu, Chang Chen, Zhengding Hu, Yufei Ding, Adnan Aziz</div><div class="meta"><span class="venue">NeurIPS 2026</span><a href="https://openreview.net/pdf?id=XyeAckrYOC">PDF</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{qiang2026asymhp,
+  title     = {AsymHP: Load-Balanced Sparse Attention for Video Diffusion Transformers},
+  author    = {Qiang, Xinwei and Guan, Yue and Zhu, Ruihan and Jagtap, Mihir and Pan, Zaifeng and Yu, Zhongkai and Chen, Chang and Hu, Zhengding and Ding, Yufei and Aziz, Adnan},
+  booktitle = {NeurIPS 2026},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-scalesim" data-tags="agents systems"><div class="t">ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management</div><div class="a">Zaifeng Pan, Yipeng Shen, Zhengding Hu, Zhuang Wang, Aninda Manocha, Zheng Wang, Zhongkai Yu, <strong>Yue Guan</strong>, Yufei Ding</div><div class="meta"><span class="venue">ICML 2026</span><a href="https://arxiv.org/abs/2601.21473">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{pan2026scalesim,
+  title     = {ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management},
+  author    = {Pan, Zaifeng and Shen, Yipeng and Hu, Zhengding and Wang, Zhuang and Manocha, Aninda and Wang, Zheng and Yu, Zhongkai and Guan, Yue and Ding, Yufei},
+  booktitle = {ICML 2026},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-proton" data-tags="systems compilers"><div class="t">Proton: Towards Multi-level, Adaptive Profiling for Triton</div><div class="a">Keren Zhou, Tianle Zhong, Hao Wu, Jihyeong Lee, <strong>Yue Guan</strong>, Yufei Ding, Corbin Robeck, Yuanwei Fang, Jeff Niu, Philippe Tillet</div><div class="meta"><span class="venue">CGO 2026</span><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{zhou2026proton,
+  title     = {Proton: Towards Multi-level, Adaptive Profiling for Triton},
+  author    = {Zhou, Keren and Zhong, Tianle and Wu, Hao and Lee, Jihyeong and Guan, Yue and Ding, Yufei and Robeck, Corbin and Fang, Yuanwei and Niu, Jeff and Tillet, Philippe},
+  booktitle = {CGO 2026},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-orders" data-tags="systems accelerators"><div class="t">Orders in Chaos: Enhancing Large-Scale MoE LLM Serving with Data Movement Forecasting</div><div class="a">Zhongkai Yu, <strong>Yue Guan</strong>, Zihao Yu, Chenyang Zhou, Shuyi Pei, Yangwook Kang, Yufei Ding, Po-An Tsai</div><div class="meta"><span class="venue">ISCA 2026</span><span class="award">&#127942; Best Paper Award</span><a href="https://arxiv.org/abs/2510.05497">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{yu2026orders,
+  title     = {Orders in Chaos: Enhancing Large-Scale MoE LLM Serving with Data Movement Forecasting},
+  author    = {Yu, Zhongkai and Guan, Yue and Yu, Zihao and Zhou, Chenyang and Pei, Shuyi and Kang, Yangwook and Ding, Yufei and Tsai, Po-An},
+  booktitle = {ISCA 2026},
+  year      = {2026}
+}</pre></details></div></li><li class="pub" id="pub-yggdrasil" data-tags="systems selected"><div class="t">Yggdrasil: Bridging Dynamic Speculation and Static Runtime for Latency-Optimal Tree-Based LLM Decoding</div><div class="a"><strong>Yue Guan</strong>, Changming Yu, Shihan Fang, Weiming Hu, Zaifeng Pan, Zheng Wang, Zihan Liu, Yangjie Zhou, Yufei Ding, Minyi Guo, Jingwen Leng</div><div class="meta"><span class="venue">NeurIPS 2025</span><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2025yggdrasil,
+  title     = {Yggdrasil: Bridging Dynamic Speculation and Static Runtime for Latency-Optimal Tree-Based LLM Decoding},
+  author    = {Guan, Yue and Yu, Changming and Fang, Shihan and Hu, Weiming and Pan, Zaifeng and Wang, Zheng and Liu, Zihan and Zhou, Yangjie and Ding, Yufei and Guo, Minyi and Leng, Jingwen},
+  booktitle = {NeurIPS 2025},
+  year      = {2025}
+}</pre></details></div></li><li class="pub" id="pub-mercury" data-tags="compilers selected"><div class="t">Mercury: Unlocking Multi-GPU Operator Optimization for LLMs via Remote Memory Scheduling</div><div class="a"><strong>Yue Guan</strong>, Xinwei Qiang, Zaifeng Pan, Daniels Johnson, Yuanwei Fang, Keren Zhou, Yuke Wang, Wanlu Li, Yufei Ding, Adnan Aziz</div><div class="meta"><span class="venue">SOSP 2025</span><a href="https://dl.acm.org/doi/abs/10.1145/3731569.3764798">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2025mercury,
+  title     = {Mercury: Unlocking Multi-GPU Operator Optimization for LLMs via Remote Memory Scheduling},
+  author    = {Guan, Yue and Qiang, Xinwei and Pan, Zaifeng and Johnson, Daniels and Fang, Yuanwei and Zhou, Keren and Wang, Yuke and Li, Wanlu and Ding, Yufei and Aziz, Adnan},
+  booktitle = {SOSP 2025},
+  year      = {2025}
+}</pre></details></div></li><li class="pub" id="pub-kperfir" data-tags="systems compilers selected"><div class="t">KPerfIR: Towards an Open and Compiler-centric Ecosystem for GPU Kernel Performance Tooling on Modern AI Workloads</div><div class="a"><strong>Yue Guan</strong>, Yuanwei Fang, Keren Zhou, Corbin Robeck, Manman Ren, Zhongkai Yu, Yufei Ding, Adnan Aziz</div><div class="meta"><span class="venue">OSDI 2025</span><a href="https://www.usenix.org/conference/osdi25/presentation/guan">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2025kperfir,
+  title     = {KPerfIR: Towards an Open and Compiler-centric Ecosystem for GPU Kernel Performance Tooling on Modern AI Workloads},
+  author    = {Guan, Yue and Fang, Yuanwei and Zhou, Keren and Robeck, Corbin and Ren, Manman and Yu, Zhongkai and Ding, Yufei and Aziz, Adnan},
+  booktitle = {OSDI 2025},
+  year      = {2025}
+}</pre></details></div></li><li class="pub" id="pub-kvflow" data-tags="agents systems"><div class="t">KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows</div><div class="a">Zaifeng Pan, Ajjkumar Patel, Zhengding Hu, Yipeng Shen, <strong>Yue Guan</strong>, Wan-Lu Li, Lianhui Qin, Yida Wang, Yufei Ding</div><div class="meta"><span class="venue">NeurIPS 2025</span><a href="https://arxiv.org/abs/2507.07400">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{pan2025kvflow,
+  title     = {KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows},
+  author    = {Pan, Zaifeng and Patel, Ajjkumar and Hu, Zhengding and Shen, Yipeng and Guan, Yue and Li, Wan-Lu and Qin, Lianhui and Wang, Yida and Ding, Yufei},
+  booktitle = {NeurIPS 2025},
+  year      = {2025}
+}</pre></details></div></li><li class="pub" id="pub-fasttree" data-tags="systems"><div class="t">FastTree: Optimizing Attention Kernel and Runtime for Tree-Structured LLM Inference</div><div class="a">Zaifeng Pan, Yitong Ding, <strong>Yue Guan</strong>, Zheng Wang, Zhongkai Yu, Xulong Tang, Yida Wang, Yufei Ding</div><div class="meta"><span class="venue">MLSys 2025</span><a href="https://openreview.net/forum?id=BwvHcHZ3kJ">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{pan2025fasttree,
+  title     = {FastTree: Optimizing Attention Kernel and Runtime for Tree-Structured LLM Inference},
+  author    = {Pan, Zaifeng and Ding, Yitong and Guan, Yue and Wang, Zheng and Yu, Zhongkai and Tang, Xulong and Wang, Yida and Ding, Yufei},
+  booktitle = {MLSys 2025},
+  year      = {2025}
+}</pre></details></div></li><li class="pub" id="pub-privategpt" data-tags="systems"><div class="t">An Efficient Private GPT Never Autoregressively Decodes</div><div class="a">Zhengyi Li, <strong>Yue Guan</strong>, Kang Yang, Yu Feng, Ning Liu, Yu Yu, Jingwen Leng, Minyi Guo</div><div class="meta"><span class="venue">ICML 2025</span><a href="https://openreview.net/pdf?id=On7Ffq7Qde">PDF</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{li2025an,
+  title     = {An Efficient Private GPT Never Autoregressively Decodes},
+  author    = {Li, Zhengyi and Guan, Yue and Yang, Kang and Feng, Yu and Liu, Ning and Yu, Yu and Leng, Jingwen and Guo, Minyi},
+  booktitle = {ICML 2025},
+  year      = {2025}
+}</pre></details></div></li><li class="pub" id="pub-wlbllm" data-tags="systems"><div class="t">WLB-LLM: Workload-Balanced 4D Parallelism for Large Language Model Training</div><div class="a">Zheng Wang, Anna Cai, Xinfeng Xie, Zaifeng Pan, <strong>Yue Guan</strong>, Weiwei Chu, Jie Wang, Shikai Li, Jianyu Huang, Chris Cai, Yuchen Hao, Yufei Ding</div><div class="meta"><span class="venue">OSDI 2025</span><a href="https://arxiv.org/abs/2503.17924">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{wang2025wlbllm,
+  title     = {WLB-LLM: Workload-Balanced 4D Parallelism for Large Language Model Training},
+  author    = {Wang, Zheng and Cai, Anna and Xie, Xinfeng and Pan, Zaifeng and Guan, Yue and Chu, Weiwei and Wang, Jie and Li, Shikai and Huang, Jianyu and Cai, Chris and Hao, Yuchen and Ding, Yufei},
+  booktitle = {OSDI 2025},
+  year      = {2025}
+}</pre></details></div></li><li class="pub" id="pub-vqllm" data-tags="compression compilers"><div class="t">VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference</div><div class="a">Zihan Liu, Xinhao Luo, Junxian Guo, Wentao Ni, Yangjie Zhou, <strong>Yue Guan</strong>, Cong Guo, Weihao Cui, Yu Feng, Minyi Guo, Yuhao Zhu, Minjia Zhang, Jingwen Leng, Chen Jin</div><div class="meta"><span class="venue">HPCA 2025</span><a href="https://arxiv.org/abs/2503.02236">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{liu2025vqllm,
+  title     = {VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference},
+  author    = {Liu, Zihan and Luo, Xinhao and Guo, Junxian and Ni, Wentao and Zhou, Yangjie and Guan, Yue and Guo, Cong and Cui, Weihao and Feng, Yu and Guo, Minyi and Zhu, Yuhao and Zhang, Minjia and Leng, Jingwen and Jin, Chen},
+  booktitle = {HPCA 2025},
+  year      = {2025}
+}</pre></details></div></li><li class="pub" id="pub-mant" data-tags="compression accelerators"><div class="t">M-ANT: Efficient Low-bit Group Quantization for LLMs via Mathematically Adaptive Numerical Type</div><div class="a">Weiming Hu, Haoyan Zhang, Cong Guo, Yu Feng, Renyang Guan, Zhendong Hua, Zihan Liu, <strong>Yue Guan</strong>, Minyi Guo, Jingwen Leng</div><div class="meta"><span class="venue">HPCA 2025</span><a href="https://arxiv.org/abs/2502.18755">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{hu2025mant,
+  title     = {M-ANT: Efficient Low-bit Group Quantization for LLMs via Mathematically Adaptive Numerical Type},
+  author    = {Hu, Weiming and Zhang, Haoyan and Guo, Cong and Feng, Yu and Guan, Renyang and Hua, Zhendong and Liu, Zihan and Guan, Yue and Guo, Minyi and Leng, Jingwen},
+  booktitle = {HPCA 2025},
+  year      = {2025}
+}</pre></details></div></li><li class="pub" id="pub-fractal" data-tags="compilers compression selected"><div class="t">Fractal: Joint Multi-Level Sparse Pattern Tuning of Accuracy and Performance for DNN Pruning</div><div class="a"><strong>Yue Guan</strong>, Changming Yu, Yangjie Zhou, Jingwen Leng, Chao Li, Minyi Guo</div><div class="meta"><span class="venue">ASPLOS 2024</span><a href="https://dl.acm.org/doi/pdf/10.1145/3620666.3651351">PDF</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2024fractal,
+  title     = {Fractal: Joint Multi-Level Sparse Pattern Tuning of Accuracy and Performance for DNN Pruning},
+  author    = {Guan, Yue and Yu, Changming and Zhou, Yangjie and Leng, Jingwen and Li, Chao and Guo, Minyi},
+  booktitle = {ASPLOS 2024},
+  year      = {2024}
+}</pre></details></div></li><li class="pub" id="pub-amanda" data-tags="systems selected"><div class="t">Amanda: Unified Instrumentation Framework for Deep Neural Networks</div><div class="a"><strong>Yue Guan</strong>, Yuxian Qiu, Jingwen Leng, Fan Yang, Shuo Yu, Yunxin Liu, Yu Feng, Yuhao Zhu, Lidong Zhou, Yun Liang, Chen Zhang, Chao Li, Minyi Guo</div><div class="meta"><span class="venue">ASPLOS 2024</span><a href="https://dl.acm.org/doi/pdf/10.1145/3617232.3624864">PDF</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2024amanda,
+  title     = {Amanda: Unified Instrumentation Framework for Deep Neural Networks},
+  author    = {Guan, Yue and Qiu, Yuxian and Leng, Jingwen and Yang, Fan and Yu, Shuo and Liu, Yunxin and Feng, Yu and Zhu, Yuhao and Zhou, Lidong and Liang, Yun and Zhang, Chen and Li, Chao and Guo, Minyi},
+  booktitle = {ASPLOS 2024},
+  year      = {2024}
+}</pre></details></div></li><li class="pub" id="pub-tiledgemm" data-tags="compression"><div class="t">Accelerating Sparse DNNs Based on Tiled GEMM</div><div class="a">Cong Guo, Fengchen Xue, Jingwen Leng, Yuxian Qiu, <strong>Yue Guan</strong>, Weihao Cui, Quan Chen, Minyi Guo</div><div class="meta"><span class="venue">TC 2024</span><a href="https://arxiv.org/pdf/2402.10876">arXiv</a><details class="bib"><summary>BibTeX</summary><pre>@article{guo2024accelerating,
+  title     = {Accelerating Sparse DNNs Based on Tiled GEMM},
+  author    = {Guo, Cong and Xue, Fengchen and Leng, Jingwen and Qiu, Yuxian and Guan, Yue and Cui, Weihao and Chen, Quan and Guo, Minyi},
+  journal   = {IEEE Transactions on Computers},
+  year      = {2024}
+}</pre></details></div></li><li class="pub" id="pub-transkimmer" data-tags="compression selected"><div class="t">Transkimmer: Transformer Learns to Layer-wise Skim</div><div class="a"><strong>Yue Guan</strong>, Zhengyi Li, Jingwen Leng, Zhouhan Lin, Minyi Guo</div><div class="meta"><span class="venue">ACL 2022</span><a href="https://aclanthology.org/2022.acl-long.502/">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2022transkimmer,
+  title     = {Transkimmer: Transformer Learns to Layer-wise Skim},
+  author    = {Guan, Yue and Li, Zhengyi and Leng, Jingwen and Lin, Zhouhan and Guo, Minyi},
+  booktitle = {ACL 2022},
+  year      = {2022}
+}</pre></details></div></li><li class="pub" id="pub-blockskim" data-tags="compression"><div class="t">Block-Skim: Efficient Question Answering for Transformer</div><div class="a"><strong>Yue Guan</strong>, Zhengyi Li, Zhouhan Lin, Yuhao Zhu, Jingwen Leng, Minyi Guo</div><div class="meta"><span class="venue">AAAI 2022</span><a href="https://ojs.aaai.org/index.php/AAAI/article/view/21316">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2022blockskim,
+  title     = {Block-Skim: Efficient Question Answering for Transformer},
+  author    = {Guan, Yue and Li, Zhengyi and Lin, Zhouhan and Zhu, Yuhao and Leng, Jingwen and Guo, Minyi},
+  booktitle = {AAAI 2022},
+  year      = {2022}
+}</pre></details></div></li><li class="pub" id="pub-pame" data-tags="systems"><div class="t">PAME: Precision-Aware Multi-Exit DNN Serving for Reducing Latencies of Batched Inferences</div><div class="a">Shulai Zhang, Weihao Cui, Quan Chen, Zhengnian Zhang, <strong>Yue Guan</strong>, Jingwen Leng, Chao Li, Minyi Guo</div><div class="meta"><span class="venue">ICS 2022</span><a href="https://raphael-hao.top/papers/pame.pdf">PDF</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{zhang2022pame,
+  title     = {PAME: Precision-Aware Multi-Exit DNN Serving for Reducing Latencies of Batched Inferences},
+  author    = {Zhang, Shulai and Cui, Weihao and Chen, Quan and Zhang, Zhengnian and Guan, Yue and Leng, Jingwen and Li, Chao and Guo, Minyi},
+  booktitle = {ICS 2022},
+  year      = {2022}
+}</pre></details></div></li><li class="pub" id="pub-coling20" data-tags="compression"><div class="t">How Far Does BERT Look At: Distance-based Clustering and Analysis of BERT&#x27;s Attention</div><div class="a"><strong>Yue Guan</strong>, Jingwen Leng, Chao Li, Quan Chen, Minyi Guo</div><div class="meta"><span class="venue">COLING 2020</span><a href="https://aclanthology.org/2020.coling-main.342/">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2020how,
+  title     = {How Far Does BERT Look At: Distance-based Clustering and Analysis of BERT&#x27;s Attention},
+  author    = {Guan, Yue and Leng, Jingwen and Li, Chao and Chen, Quan and Guo, Minyi},
+  booktitle = {COLING 2020},
+  year      = {2020}
+}</pre></details></div></li><li class="pub" id="pub-tilewise" data-tags="compression"><div class="t">Accelerating Sparse DNN Models without Hardware-Support via Tile-wise Sparsity</div><div class="a">Cong Guo, Bo Yang Hsueh, Jingwen Leng, Yuxian Qiu, <strong>Yue Guan</strong>, Zehuan Wang, Xiaoying Jia, Xipeng Li, Minyi Guo, Yuhao Zhu</div><div class="meta"><span class="venue">SC 2020</span><a href="https://ieeexplore.ieee.org/abstract/document/9355304">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guo2020accelerating,
+  title     = {Accelerating Sparse DNN Models without Hardware-Support via Tile-wise Sparsity},
+  author    = {Guo, Cong and Hsueh, Bo Yang and Leng, Jingwen and Qiu, Yuxian and Guan, Yue and Wang, Zehuan and Jia, Xiaoying and Li, Xipeng and Guo, Minyi and Zhu, Yuhao},
+  booktitle = {SC 2020},
+  year      = {2020}
+}</pre></details></div></li><li class="pub" id="pub-ieice20" data-tags="accelerators"><div class="t">Co-Design of Binary Processing in Memory ReRAM Array and DNN Model Optimization Algorithm</div><div class="a"><strong>Yue Guan</strong>, Takashi Ohsawa</div><div class="meta"><span class="venue">IEICE Trans. Electron. 2020</span><a href="https://www.jstage.jst.go.jp/article/transele/E103.C/11/E103.C_2019ECP5046/_article">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@article{guan2020codesign,
+  title     = {Co-Design of Binary Processing in Memory ReRAM Array and DNN Model Optimization Algorithm},
+  author    = {Guan, Yue and Ohsawa, Takashi},
+  journal   = {IEICE Transactions on Electronics},
+  year      = {2020}
+}</pre></details></div></li><li class="pub" id="pub-imw19" data-tags="accelerators"><div class="t">Co-Design of DNN Model Optimization for Binary ReRAM Array In-Memory Processing</div><div class="a"><strong>Yue Guan</strong>, Takashi Ohsawa</div><div class="meta"><span class="venue">IMW 2019</span><a href="https://ieeexplore.ieee.org/abstract/document/8739722/">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@inproceedings{guan2019codesign,
+  title     = {Co-Design of DNN Model Optimization for Binary ReRAM Array In-Memory Processing},
+  author    = {Guan, Yue and Ohsawa, Takashi},
+  booktitle = {IMW 2019},
+  year      = {2019}
+}</pre></details></div></li></ol></div>
+  </section>
+
+  <section id="talks">
+    <h2>Talks</h2>
+    <div class="talks-scroll" tabindex="0" role="region" aria-label="Talks, scrollable"><table class="talks"><thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Title</th></tr></thead><tbody><tr><td class="d">Nov 2026</td><td class="v">GPUMode</td><td class="t">Multi-GPU Auto-Tuning Compilers</td></tr><tr><td class="d">Nov 2026</td><td class="v">Architecture Seminar, UC San Diego</td><td class="t">Generating Efficient Programs for AI Accelerators</td></tr><tr><td class="d">Apr 2026</td><td class="v">DSL Seminar, University of Pennsylvania</td><td class="t">ML Tensor Compilers</td></tr><tr><td class="d">Oct 2025</td><td class="v">George Mason University</td><td class="t">ML Tensor Compilers</td></tr><tr><td class="d">Oct 2025</td><td class="v">Meta</td><td class="t">Mercury: Unlocking Multi-GPU Operator Optimization for LLMs via Remote Memory Scheduling</td></tr><tr><td class="d">Sep 2025</td><td class="v">ML System Seminar, Rice University</td><td class="t">ML Tensor Compilers</td></tr><tr><td class="d">Jul 2025</td><td class="v">ByteDance Seed</td><td class="t">KPerfIR: Towards an Open and Compiler-centric Ecosystem for GPU Kernel Performance Tooling on Modern AI Workloads</td></tr><tr><td class="d">May 2025</td><td class="v">MLSys Seminar, UC San Diego</td><td class="t">KPerfIR: Towards an Open and Compiler-centric Ecosystem for GPU Kernel Performance Tooling on Modern AI Workloads</td></tr><tr><td class="d">Mar 2025</td><td class="v">Meta</td><td class="t">Distributed Compiler for AI Operators</td></tr><tr><td class="d">Nov 2024</td><td class="v">ML Systems Group, UC San Diego</td><td class="t">&mdash;</td></tr><tr><td class="d">Jun 2024</td><td class="v">MSRA</td><td class="t">Amanda: Unified Instrumentation Framework for Deep Neural Networks</td></tr><tr><td class="d">May 2024</td><td class="v">ISEDA Tutorial</td><td class="t">Amanda: Unified Instrumentation Framework for Deep Neural Networks</td></tr><tr><td class="d">Apr 2024</td><td class="v">ASPLOS Tutorial</td><td class="t">Amanda: Unified Instrumentation Framework for Deep Neural Networks</td></tr><tr><td class="d">Dec 2023</td><td class="v">ChinaSys</td><td class="t">Amanda: Unified Instrumentation Framework for Deep Neural Networks</td></tr></tbody></table></div>
+  </section>
+
+  <section id="service">
+    <h2>Academic Service</h2>
+    <dl class="list"><dt>2027</dt><dd>Web Chair: PPoPP<br>Extended Program Committee: EuroSys</dd><dt>2026</dt><dd>Gold Reviewer: ICML<br>Reviewer: NeurIPS, ICLR, TACO<br>Artifact Evaluation: ASPLOS</dd><dt>2025</dt><dd>Reviewer: NeurIPS, TACO, CAL, AAAI<br>Artifact Evaluation: SOSP</dd><dt>2024</dt><dd>Reviewer: AAAI</dd><dt>2023</dt><dd>Reviewer: AAAI, EMNLP</dd><dt>2022</dt><dd>Reviewer: AAAI</dd></dl>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <dl class="list"><dt>2024</dt><dd>Teaching assistant, Advanced Machine Learning Systems, Shanghai Jiao Tong University</dd><dt>2020</dt><dd>Teaching assistant, Computer Organization, Shanghai Jiao Tong University</dd><dt>2019</dt><dd>Teaching assistant, Computer Organization, Shanghai Jiao Tong University</dd><dt>2018</dt><dd>Teaching assistant, Semiconductor Memory Devices, Waseda University</dd><dt>2018</dt><dd>Teaching assistant, Emerging Memories, Waseda University</dd></dl>
+  </section>
+
+  <section id="awards">
+    <h2>Honors &amp; Awards</h2>
+    <dl class="list"><dt>2026</dt><dd>OSDI 2026 Professional Grant</dd><dt>2026</dt><dd>ISCA 2026 Best Paper Award (Orders in Chaos)</dd><dt>2023</dt><dd>Distinguished Ph.D. of the John Hopcroft Center for Computer Science, Shanghai Jiao Tong University</dd><dt>2019</dt><dd>Monbukagakusho Honor&#x27;s Scholarship, Waseda University</dd><dt>2018</dt><dd>Reserved Scholarship for Successful International Examinees, Waseda University</dd><dt>2015</dt><dd>Distinguished Undergraduate of Shanghai Jiao Tong University</dd></dl>
+  </section>
+
+  <section id="background">
+    <h2>Background</h2>
+    <h3>Experience</h3>
+    <dl class="list"><dt>Oct 2024 – now</dt><dd>Postdoctoral Researcher, Picasso Lab, UC San Diego (advisor: Yufei Ding)</dd><dt>Sep 2023 – Dec 2023</dt><dd>Research Intern, NVIDIA, Shanghai</dd><dt>Aug 2022 – Aug 2023</dt><dd>Research Intern, Qizhi Institute, Shanghai</dd><dt>Jun 2020 – Oct 2020</dt><dd>Intern, NVIDIA, Beijing</dd></dl>
+    <h3>Education</h3>
+    <dl class="list"><dt>2019 – 2024</dt><dd>Ph.D., Computer Science, Department of Computer Science and Engineering, Shanghai Jiao Tong University (advisor: Jingwen Leng)</dd><dt>2017 – 2019</dt><dd>M.E., Integrated Systems, School of Information, Production and Systems, Waseda University (advisor: Takashi Ohsawa)</dd><dt>2014 – 2018</dt><dd>B.S., Computer Science (IEEE Honor Class), Department of Computer Science and Engineering, Shanghai Jiao Tong University</dd></dl>
+  </section>
+
+  <section id="personal">
+    <h2>Beyond Research</h2>
+    <p>Super baseball fan. Let’s go <a href="https://en.wikipedia.org/wiki/Fukuoka_SoftBank_Hawks">Fukuoka SoftBank Hawks</a> and <a href="https://en.wikipedia.org/wiki/San_Diego_Padres">San Diego Padres</a>! I enjoy doing some sabermetrics with ML and LLMs, and I am more than happy to have a random chat about these little projects.</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Yue Guan. <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

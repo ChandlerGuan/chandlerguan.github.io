@@ -1,0 +1,783 @@
+[
+  {
+    "id": "tritongym",
+    "title": "TritonGym: A Benchmark for Agentic LLM Workflows in Triton GPU Code Generation",
+    "authors": [
+      "Yue Guan",
+      "Yichen Lin",
+      "Xu Zhao",
+      "Jianzhu Yao",
+      "Xinwei Qiang",
+      "Zhongkai Yu",
+      "Pramod Viswanath",
+      "Yufei Ding",
+      "Adnan Aziz"
+    ],
+    "venue": "ICML",
+    "year": 2026,
+    "kind": "conference",
+    "tags": [
+      "agents",
+      "compilers"
+    ],
+    "selected": true,
+    "links": {}
+  },
+  {
+    "id": "syncopate",
+    "title": "Syncopate: Automatic Fine-Grained Compute-Communication Overlap via Chunk-Centric Scheduling",
+    "authors": [
+      "Xinwei Qiang*",
+      "Yue Guan*",
+      "Zhengding Hu",
+      "Keren Zhou",
+      "Yufei Ding",
+      "Adnan Aziz"
+    ],
+    "venue": "OSDI",
+    "year": 2026,
+    "kind": "conference",
+    "tags": [
+      "compilers"
+    ],
+    "selected": true,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2601.20595"
+    }
+  },
+  {
+    "id": "yggdrasil",
+    "title": "Yggdrasil: Bridging Dynamic Speculation and Static Runtime for Latency-Optimal Tree-Based LLM Decoding",
+    "authors": [
+      "Yue Guan",
+      "Changming Yu",
+      "Shihan Fang",
+      "Weiming Hu",
+      "Zaifeng Pan",
+      "Zheng Wang",
+      "Zihan Liu",
+      "Yangjie Zhou",
+      "Yufei Ding",
+      "Minyi Guo",
+      "Jingwen Leng"
+    ],
+    "venue": "NeurIPS",
+    "year": 2025,
+    "kind": "conference",
+    "tags": [
+      "systems"
+    ],
+    "selected": true,
+    "links": {}
+  },
+  {
+    "id": "mercury",
+    "title": "Mercury: Unlocking Multi-GPU Operator Optimization for LLMs via Remote Memory Scheduling",
+    "authors": [
+      "Yue Guan",
+      "Xinwei Qiang",
+      "Zaifeng Pan",
+      "Daniels Johnson",
+      "Yuanwei Fang",
+      "Keren Zhou",
+      "Yuke Wang",
+      "Wanlu Li",
+      "Yufei Ding",
+      "Adnan Aziz"
+    ],
+    "venue": "SOSP",
+    "year": 2025,
+    "kind": "conference",
+    "tags": [
+      "compilers"
+    ],
+    "selected": true,
+    "links": {
+      "paper": "https://dl.acm.org/doi/abs/10.1145/3731569.3764798"
+    }
+  },
+  {
+    "id": "kperfir",
+    "title": "KPerfIR: Towards an Open and Compiler-centric Ecosystem for GPU Kernel Performance Tooling on Modern AI Workloads",
+    "authors": [
+      "Yue Guan",
+      "Yuanwei Fang",
+      "Keren Zhou",
+      "Corbin Robeck",
+      "Manman Ren",
+      "Zhongkai Yu",
+      "Yufei Ding",
+      "Adnan Aziz"
+    ],
+    "venue": "OSDI",
+    "year": 2025,
+    "kind": "conference",
+    "tags": [
+      "systems",
+      "compilers"
+    ],
+    "selected": true,
+    "links": {
+      "paper": "https://www.usenix.org/conference/osdi25/presentation/guan"
+    }
+  },
+  {
+    "id": "fractal",
+    "title": "Fractal: Joint Multi-Level Sparse Pattern Tuning of Accuracy and Performance for DNN Pruning",
+    "authors": [
+      "Yue Guan",
+      "Changming Yu",
+      "Yangjie Zhou",
+      "Jingwen Leng",
+      "Chao Li",
+      "Minyi Guo"
+    ],
+    "venue": "ASPLOS",
+    "year": 2024,
+    "kind": "conference",
+    "tags": [
+      "compilers",
+      "compression"
+    ],
+    "selected": true,
+    "links": {
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3620666.3651351"
+    }
+  },
+  {
+    "id": "amanda",
+    "title": "Amanda: Unified Instrumentation Framework for Deep Neural Networks",
+    "authors": [
+      "Yue Guan",
+      "Yuxian Qiu",
+      "Jingwen Leng",
+      "Fan Yang",
+      "Shuo Yu",
+      "Yunxin Liu",
+      "Yu Feng",
+      "Yuhao Zhu",
+      "Lidong Zhou",
+      "Yun Liang",
+      "Chen Zhang",
+      "Chao Li",
+      "Minyi Guo"
+    ],
+    "venue": "ASPLOS",
+    "year": 2024,
+    "kind": "conference",
+    "tags": [
+      "systems"
+    ],
+    "selected": true,
+    "links": {
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3617232.3624864"
+    }
+  },
+  {
+    "id": "transkimmer",
+    "title": "Transkimmer: Transformer Learns to Layer-wise Skim",
+    "authors": [
+      "Yue Guan",
+      "Zhengyi Li",
+      "Jingwen Leng",
+      "Zhouhan Lin",
+      "Minyi Guo"
+    ],
+    "venue": "ACL",
+    "year": 2022,
+    "kind": "conference",
+    "tags": [
+      "compression"
+    ],
+    "selected": true,
+    "links": {
+      "paper": "https://aclanthology.org/2022.acl-long.502/"
+    }
+  },
+  {
+    "id": "qubrio",
+    "title": "Qubrio: High-Performance Quantum Compilation via Multi-Agent LLM Collaboration",
+    "authors": [
+      "Jixuan Ruan",
+      "Zhuo Cui",
+      "Zhengding Hu",
+      "Zhongkai Yu",
+      "Xiang Fang",
+      "Yue Guan",
+      "Jason Ludmir",
+      "Phillip E Weinberg",
+      "Xiu-Zhe Luo",
+      "Sheng-Tao Wang",
+      "Sonia Lopez Alarcon",
+      "Hezi Zhang",
+      "Yufei Ding"
+    ],
+    "venue": "NeurIPS",
+    "year": 2026,
+    "kind": "conference",
+    "tags": [
+      "agents",
+      "compilers"
+    ],
+    "selected": false,
+    "links": {
+      "pdf": "https://openreview.net/pdf?id=sXWcrsoU6J"
+    }
+  },
+  {
+    "id": "flashevolve",
+    "title": "FlashEvolve: Accelerating Agent Self-Evolution with Asynchronous Stage Orchestration",
+    "authors": [
+      "Zhengding Hu",
+      "Mingge Lu",
+      "Zhen Wang",
+      "Jixuan Ruan",
+      "Chang Chen",
+      "Zaifeng Pan",
+      "Yue Guan",
+      "Ruiyi Wang",
+      "Zhongkai Yu",
+      "Chao Zhang",
+      "Yufei Ding"
+    ],
+    "venue": "NeurIPS",
+    "year": 2026,
+    "kind": "conference",
+    "tags": [
+      "agents",
+      "systems"
+    ],
+    "selected": false,
+    "links": {
+      "pdf": "https://openreview.net/pdf?id=hQqV68QK4q"
+    }
+  },
+  {
+    "id": "asymhp",
+    "title": "AsymHP: Load-Balanced Sparse Attention for Video Diffusion Transformers",
+    "authors": [
+      "Xinwei Qiang",
+      "Yue Guan",
+      "Ruihan Zhu",
+      "Mihir Jagtap",
+      "Zaifeng Pan",
+      "Zhongkai Yu",
+      "Chang Chen",
+      "Zhengding Hu",
+      "Yufei Ding",
+      "Adnan Aziz"
+    ],
+    "venue": "NeurIPS",
+    "year": 2026,
+    "kind": "conference",
+    "tags": [
+      "systems"
+    ],
+    "selected": false,
+    "links": {
+      "pdf": "https://openreview.net/pdf?id=XyeAckrYOC"
+    }
+  },
+  {
+    "id": "scalesim",
+    "title": "ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management",
+    "authors": [
+      "Zaifeng Pan",
+      "Yipeng Shen",
+      "Zhengding Hu",
+      "Zhuang Wang",
+      "Aninda Manocha",
+      "Zheng Wang",
+      "Zhongkai Yu",
+      "Yue Guan",
+      "Yufei Ding"
+    ],
+    "venue": "ICML",
+    "year": 2026,
+    "kind": "conference",
+    "tags": [
+      "agents",
+      "systems"
+    ],
+    "selected": false,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2601.21473"
+    }
+  },
+  {
+    "id": "proton",
+    "title": "Proton: Towards Multi-level, Adaptive Profiling for Triton",
+    "authors": [
+      "Keren Zhou",
+      "Tianle Zhong",
+      "Hao Wu",
+      "Jihyeong Lee",
+      "Yue Guan",
+      "Yufei Ding",
+      "Corbin Robeck",
+      "Yuanwei Fang",
+      "Jeff Niu",
+      "Philippe Tillet"
+    ],
+    "venue": "CGO",
+    "year": 2026,
+    "kind": "conference",
+    "tags": [
+      "systems",
+      "compilers"
+    ],
+    "selected": false,
+    "links": {}
+  },
+  {
+    "id": "orders",
+    "title": "Orders in Chaos: Enhancing Large-Scale MoE LLM Serving with Data Movement Forecasting",
+    "authors": [
+      "Zhongkai Yu",
+      "Yue Guan",
+      "Zihao Yu",
+      "Chenyang Zhou",
+      "Shuyi Pei",
+      "Yangwook Kang",
+      "Yufei Ding",
+      "Po-An Tsai"
+    ],
+    "venue": "ISCA",
+    "year": 2026,
+    "kind": "conference",
+    "tags": [
+      "systems",
+      "accelerators"
+    ],
+    "selected": false,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2510.05497"
+    },
+    "award": "Best Paper Award"
+  },
+  {
+    "id": "kvflow",
+    "title": "KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows",
+    "authors": [
+      "Zaifeng Pan",
+      "Ajjkumar Patel",
+      "Zhengding Hu",
+      "Yipeng Shen",
+      "Yue Guan",
+      "Wan-Lu Li",
+      "Lianhui Qin",
+      "Yida Wang",
+      "Yufei Ding"
+    ],
+    "venue": "NeurIPS",
+    "year": 2025,
+    "kind": "conference",
+    "tags": [
+      "agents",
+      "systems"
+    ],
+    "selected": false,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2507.07400"
+    }
+  },
+  {
+    "id": "fasttree",
+    "title": "FastTree: Optimizing Attention Kernel and Runtime for Tree-Structured LLM Inference",
+    "authors": [
+      "Zaifeng Pan",
+      "Yitong Ding",
+      "Yue Guan",
+      "Zheng Wang",
+      "Zhongkai Yu",
+      "Xulong Tang",
+      "Yida Wang",
+      "Yufei Ding"
+    ],
+    "venue": "MLSys",
+    "year": 2025,
+    "kind": "conference",
+    "tags": [
+      "systems"
+    ],
+    "selected": false,
+    "links": {
+      "paper": "https://openreview.net/forum?id=BwvHcHZ3kJ"
+    }
+  },
+  {
+    "id": "privategpt",
+    "title": "An Efficient Private GPT Never Autoregressively Decodes",
+    "authors": [
+      "Zhengyi Li",
+      "Yue Guan",
+      "Kang Yang",
+      "Yu Feng",
+      "Ning Liu",
+      "Yu Yu",
+      "Jingwen Leng",
+      "Minyi Guo"
+    ],
+    "venue": "ICML",
+    "year": 2025,
+    "kind": "conference",
+    "tags": [
+      "systems"
+    ],
+    "selected": false,
+    "links": {
+      "pdf": "https://openreview.net/pdf?id=On7Ffq7Qde"
+    }
+  },
+  {
+    "id": "wlbllm",
+    "title": "WLB-LLM: Workload-Balanced 4D Parallelism for Large Language Model Training",
+    "authors": [
+      "Zheng Wang",
+      "Anna Cai",
+      "Xinfeng Xie",
+      "Zaifeng Pan",
+      "Yue Guan",
+      "Weiwei Chu",
+      "Jie Wang",
+      "Shikai Li",
+      "Jianyu Huang",
+      "Chris Cai",
+      "Yuchen Hao",
+      "Yufei Ding"
+    ],
+    "venue": "OSDI",
+    "year": 2025,
+    "kind": "conference",
+    "tags": [
+      "systems"
+    ],
+    "selected": false,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2503.17924"
+    }
+  },
+  {
+    "id": "vqllm",
+    "title": "VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference",
+    "authors": [
+      "Zihan Liu",
+      "Xinhao Luo",
+      "Junxian Guo",
+      "Wentao Ni",
+      "Yangjie Zhou",
+      "Yue Guan",
+      "Cong Guo",
+      "Weihao Cui",
+      "Yu Feng",
+      "Minyi Guo",
+      "Yuhao Zhu",
+      "Minjia Zhang",
+      "Jingwen Leng",
+      "Chen Jin"
+    ],
+    "venue": "HPCA",
+    "year": 2025,
+    "kind": "conference",
+    "tags": [
+      "compression",
+      "compilers"
+    ],
+    "selected": false,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2503.02236"
+    }
+  },
+  {
+    "id": "mant",
+    "title": "M-ANT: Efficient Low-bit Group Quantization for LLMs via Mathematically Adaptive Numerical Type",
+    "authors": [
+      "Weiming Hu",
+      "Haoyan Zhang",
+      "Cong Guo",
+      "Yu Feng",
+      "Renyang Guan",
+      "Zhendong Hua",
+      "Zihan Liu",
+      "Yue Guan",
+      "Minyi Guo",
+      "Jingwen Leng"
+    ],
+    "venue": "HPCA",
+    "year": 2025,
+    "kind": "conference",
+    "tags": [
+      "compression",
+      "accelerators"
+    ],
+    "selected": false,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2502.18755"
+    }
+  },
+  {
+    "id": "tiledgemm",
+    "title": "Accelerating Sparse DNNs Based on Tiled GEMM",
+    "authors": [
+      "Cong Guo",
+      "Fengchen Xue",
+      "Jingwen Leng",
+      "Yuxian Qiu",
+      "Yue Guan",
+      "Weihao Cui",
+      "Quan Chen",
+      "Minyi Guo"
+    ],
+    "venue": "IEEE Transactions on Computers",
+    "short": "TC",
+    "year": 2024,
+    "kind": "journal",
+    "tags": [
+      "compression"
+    ],
+    "selected": false,
+    "links": {
+      "arxiv": "https://arxiv.org/pdf/2402.10876"
+    }
+  },
+  {
+    "id": "blockskim",
+    "title": "Block-Skim: Efficient Question Answering for Transformer",
+    "authors": [
+      "Yue Guan",
+      "Zhengyi Li",
+      "Zhouhan Lin",
+      "Yuhao Zhu",
+      "Jingwen Leng",
+      "Minyi Guo"
+    ],
+    "venue": "AAAI",
+    "year": 2022,
+    "kind": "conference",
+    "tags": [
+      "compression"
+    ],
+    "selected": false,
+    "links": {
+      "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/21316"
+    }
+  },
+  {
+    "id": "pame",
+    "title": "PAME: Precision-Aware Multi-Exit DNN Serving for Reducing Latencies of Batched Inferences",
+    "authors": [
+      "Shulai Zhang",
+      "Weihao Cui",
+      "Quan Chen",
+      "Zhengnian Zhang",
+      "Yue Guan",
+      "Jingwen Leng",
+      "Chao Li",
+      "Minyi Guo"
+    ],
+    "venue": "ICS",
+    "year": 2022,
+    "kind": "conference",
+    "tags": [
+      "systems"
+    ],
+    "selected": false,
+    "links": {
+      "pdf": "https://raphael-hao.top/papers/pame.pdf"
+    }
+  },
+  {
+    "id": "coling20",
+    "title": "How Far Does BERT Look At: Distance-based Clustering and Analysis of BERT's Attention",
+    "authors": [
+      "Yue Guan",
+      "Jingwen Leng",
+      "Chao Li",
+      "Quan Chen",
+      "Minyi Guo"
+    ],
+    "venue": "COLING",
+    "year": 2020,
+    "kind": "conference",
+    "tags": [
+      "compression"
+    ],
+    "selected": false,
+    "links": {
+      "paper": "https://aclanthology.org/2020.coling-main.342/"
+    }
+  },
+  {
+    "id": "tilewise",
+    "title": "Accelerating Sparse DNN Models without Hardware-Support via Tile-wise Sparsity",
+    "authors": [
+      "Cong Guo",
+      "Bo Yang Hsueh",
+      "Jingwen Leng",
+      "Yuxian Qiu",
+      "Yue Guan",
+      "Zehuan Wang",
+      "Xiaoying Jia",
+      "Xipeng Li",
+      "Minyi Guo",
+      "Yuhao Zhu"
+    ],
+    "venue": "SC",
+    "year": 2020,
+    "kind": "conference",
+    "tags": [
+      "compression"
+    ],
+    "selected": false,
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/abstract/document/9355304"
+    }
+  },
+  {
+    "id": "tlx",
+    "title": "TLX: Hardware-Native, Evolvable MIMW GPU Compiler for Large-scale Production Environments",
+    "authors": [
+      "Yue Guan",
+      "Hongtao Yu",
+      "Peng Chen",
+      "Daohang Shi",
+      "Karthikeyan Manivannan",
+      "Nick Riasanovsky",
+      "Manman Ren",
+      "Lei Wang",
+      "Shane Nay",
+      "Partha Kanuparthy",
+      "Zhijing Li",
+      "Ying Liu",
+      "Zaifeng Pan",
+      "Zhengding Hu",
+      "Yufei Ding"
+    ],
+    "venue": "arXiv",
+    "year": 2026,
+    "kind": "preprint",
+    "tags": [
+      "compilers"
+    ],
+    "selected": true,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2605.10905"
+    }
+  },
+  {
+    "id": "argus",
+    "title": "Argus: Orchestrating Cross-Layer GPU Performance Measurements around Semantic Regions",
+    "authors": [
+      "Jianzhu Yao*",
+      "Yue Guan*",
+      "Srivatsan Ramesh",
+      "Yuanwei Fang",
+      "Jian Jiao",
+      "Boda Li",
+      "Yueming Hao",
+      "Xinwei Qiang",
+      "Pramod Viswanath",
+      "Yufei Ding",
+      "Bill Yoshimi",
+      "Alexey Loginov",
+      "Shane Nay",
+      "Adnan Aziz"
+    ],
+    "venue": "arXiv",
+    "year": 2026,
+    "kind": "preprint",
+    "tags": [
+      "agents",
+      "systems"
+    ],
+    "selected": false,
+    "links": {
+      "arxiv": "https://arxiv.org/abs/2609.12299"
+    }
+  },
+  {
+    "id": "pancake",
+    "title": "Pancake: Hierarchical Memory System for Multi-Agent LLM Serving",
+    "authors": [
+      "Zhengding Hu",
+      "Zaifeng Pan",
+      "Prabhleen Kaur",
+      "Vibha Murthy",
+      "Zhongkai Yu",
+      "Yue Guan",
+      "Zhen Wang",
+      "Steven Swanson",
+      "Yufei Ding"
+    ],
+    "venue": "arXiv",
+    "year": 2026,
+    "kind": "preprint",
+    "tags": [
+      "agents",
+      "systems"
+    ],
+    "selected": false,
+    "links": {}
+  },
+  {
+    "id": "jigsawrl",
+    "title": "JigsawRL: Assembling RL Pipelines for Efficient LLM Post-Training",
+    "authors": [
+      "Zhengding Hu",
+      "Hehua Ouyang",
+      "Chang Chen",
+      "Zaifeng Pan",
+      "Yue Guan",
+      "Zhongkai Yu",
+      "Zhen Wang",
+      "Steven Swanson",
+      "Yufei Ding"
+    ],
+    "venue": "arXiv",
+    "year": 2026,
+    "kind": "preprint",
+    "tags": [
+      "agents",
+      "systems"
+    ],
+    "selected": false,
+    "links": {}
+  },
+  {
+    "id": "ieice20",
+    "title": "Co-Design of Binary Processing in Memory ReRAM Array and DNN Model Optimization Algorithm",
+    "authors": [
+      "Yue Guan",
+      "Takashi Ohsawa"
+    ],
+    "venue": "IEICE Transactions on Electronics",
+    "short": "IEICE Trans. Electron.",
+    "year": 2020,
+    "kind": "journal",
+    "tags": [
+      "accelerators"
+    ],
+    "selected": false,
+    "links": {
+      "paper": "https://www.jstage.jst.go.jp/article/transele/E103.C/11/E103.C_2019ECP5046/_article"
+    }
+  },
+  {
+    "id": "imw19",
+    "title": "Co-Design of DNN Model Optimization for Binary ReRAM Array In-Memory Processing",
+    "authors": [
+      "Yue Guan",
+      "Takashi Ohsawa"
+    ],
+    "venue": "IMW",
+    "year": 2019,
+    "kind": "conference",
+    "tags": [
+      "accelerators"
+    ],
+    "selected": false,
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/abstract/document/8739722/"
+    }
+  }
+]
