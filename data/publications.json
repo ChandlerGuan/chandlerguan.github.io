@@ -661,7 +661,8 @@
     ],
     "selected": true,
     "links": {
-      "arxiv": "https://arxiv.org/abs/2605.10905"
+      "arxiv": "https://arxiv.org/abs/2605.10905",
+      "blog": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/"
     }
   },
   {
@@ -720,8 +721,8 @@
     "links": {}
   },
   {
-    "id": "jigsawrl",
-    "title": "JigsawRL: Assembling RL Pipelines for Efficient LLM Post-Training",
+    "id": "puzzrl",
+    "title": "PuzzRL: Assembling RL Pipelines for Efficient LLM Post-Training",
     "authors": [
       "Zhengding Hu",
       "Hehua Ouyang",
@@ -733,9 +734,9 @@
       "Steven Swanson",
       "Yufei Ding"
     ],
-    "venue": "arXiv",
-    "year": 2026,
-    "kind": "preprint",
+    "venue": "HPCA",
+    "year": 2027,
+    "kind": "conference",
     "tags": [
       "agents",
       "systems"

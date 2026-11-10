@@ -239,6 +239,10 @@
   "orcid": "https://orcid.org/0009-0005-7433-2627",
   "news": [
     {
+      "date": "Nov 2026",
+      "text": "PuzzRL is accepted by HPCA 2027."
+    },
+    {
       "date": "Sep 2026",
       "text": "Three papers (AsymHP, FlashEvolve, Qubrio) are accepted by NeurIPS 2026."
     },
