@@ -1,5 +1,24 @@
 [
   {
+    "id": "carta",
+    "title": "CARTA: The Strategy Text, Not the LLM, Carries Most of the Gain in Tensor Mapping",
+    "authors": [
+      "Yue Guan",
+      "Yichen Lin",
+      "Zhongkai Yu",
+      "Yufei Ding"
+    ],
+    "venue": "ICLR",
+    "year": 2027,
+    "kind": "conference",
+    "tags": [
+      "agents",
+      "compilers"
+    ],
+    "selected": true,
+    "links": {}
+  },
+  {
     "id": "tritongym",
     "title": "TritonGym: A Benchmark for Agentic LLM Workflows in Triton GPU Code Generation",
     "authors": [

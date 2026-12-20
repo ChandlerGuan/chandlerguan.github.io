@@ -239,6 +239,10 @@
   "orcid": "https://orcid.org/0009-0005-7433-2627",
   "news": [
     {
+      "date": "Dec 2026",
+      "text": "CARTA is accepted by ICLR 2027."
+    },
+    {
       "date": "Nov 2026",
       "text": "PuzzRL is accepted by HPCA 2027."
     },
